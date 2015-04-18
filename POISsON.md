@@ -12,6 +12,8 @@
 Copyright (c) 2015 Advanced Institute for Computational Science, RIKEN. 
 All rights reserved.
 
+ただし、ソース内にMITライセンスのオープンソースコードを含む。
+
 ## Contributor
 * Kenji    Ono        keno@riken.jp
 * Tomohiro Kawabnabe
