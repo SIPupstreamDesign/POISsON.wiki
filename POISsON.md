@@ -1,4 +1,4 @@
-# POISsON
+## プロダクト名
 PrObe In SolutiON space のAcronymをとるとPOISON（毒）になってしまうので、spaceの"s"を入れて魚。数学者でもある。
 
 ## 機能
@@ -17,4 +17,6 @@ All rights reserved.
 * Tomohiro Kawabnabe
 * Kentarou Oku
 
+## Acknowledgment
+本プログラムは、「ＳＩＰ（戦略的イノベーション創造プログラム）／革新的設計生産技術」の採択テーマ「全体俯瞰設計と製品設計の着想を支援するワークスペースの研究開発」に関する研究開発の一環で開発された。
 
